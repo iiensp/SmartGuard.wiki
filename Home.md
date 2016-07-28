@@ -7,8 +7,10 @@ In our implementation, we focusing on the tradeoffs between battery capacity cos
 
 As a result, based on the current state of the device and the privacy requirement, the apk give a reasonable PPM and parameter.
 
+##Target platforms
+* API level 16 or later
+
 ##ScreenShots
 ![Main Window](https://github.com/iiensp/SmartGuard/blob/master/Screenshots/mainlayout.png)
 ![Get recommendation](https://github.com/iiensp/SmartGuard/blob/master/Screenshots/recommendation.png)
-
 
