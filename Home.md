@@ -4,6 +4,7 @@ This is a apk file for our INFOCOM 2017 paper "Personalized Privacy Preservation
 
 ##Implementation Details
 In our implementation, we focusing on the tradeoffs between battery capacity cost, network tariff and privacy requirement. We provide two PPMs(Privacy Preserving Mechanisms) for privacy preservation, Paillier-based and k-anonymity-based approaches, each of them has two parameters. We denote Paillier with 512 bits and 2048 bits key length, k-anonymity with k = 10, 30. 
+
 As a result, based on the current state of the device and the privacy requirement, the apk give a reasonable PPM and parameter.
 
 ##ScreenShots
